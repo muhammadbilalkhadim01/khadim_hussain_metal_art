@@ -1,0 +1,11 @@
+[11-Jul-2024 15:18:02 UTC] PHP Warning:  Undefined array key "p_id" in /home/singxkmc/dev.single-solution.com/sk_supermarket_v7/ajax/view_price.php on line 5
+[11-Jul-2024 15:18:02 UTC] PHP Warning:  Undefined array key "size" in /home/singxkmc/dev.single-solution.com/sk_supermarket_v7/ajax/view_price.php on line 6
+[11-Jul-2024 15:18:02 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/singxkmc/dev.single-solution.com/sk_supermarket_v7/ajax/view_price.php on line 14
+[11-Jul-2024 15:18:02 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/singxkmc/dev.single-solution.com/sk_supermarket_v7/ajax/view_price.php on line 18
+[11-Jul-2024 15:18:02 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/singxkmc/dev.single-solution.com/sk_supermarket_v7/ajax/view_price.php on line 22
+[11-Jul-2024 15:18:02 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/singxkmc/dev.single-solution.com/sk_supermarket_v7/ajax/view_price.php on line 30
+[19-Dec-2024 02:52:28 UTC] PHP Warning:  Undefined array key "p_id" in /home/singxkmc/dev.single-solution.com/sk_supermarket_v7/ajax/add_to_cart.php on line 5
+[19-Dec-2024 02:52:28 UTC] PHP Warning:  Undefined array key "size" in /home/singxkmc/dev.single-solution.com/sk_supermarket_v7/ajax/add_to_cart.php on line 6
+[19-Dec-2024 02:52:28 UTC] PHP Warning:  Undefined array key "price" in /home/singxkmc/dev.single-solution.com/sk_supermarket_v7/ajax/add_to_cart.php on line 7
+[19-Dec-2024 02:52:28 UTC] PHP Warning:  Undefined array key "quantity" in /home/singxkmc/dev.single-solution.com/sk_supermarket_v7/ajax/add_to_cart.php on line 8
+[26-Apr-2025 21:35:38 UTC] PHP Warning:  Undefined array key "c_id" in /home/singxkmc/dev.single-solution.com/sk_supermarket_v7/ajax/remove_cart.php on line 6

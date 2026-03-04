@@ -1,0 +1,20 @@
+Options -Indexes
+RewriteEngine On
+
+# ============================================================
+# SEO-FRIENDLY URLs — Khadim Hussain Metal Art
+# ============================================================
+
+# Single Product: /product/aluminum-outdoor-chair
+RewriteRule ^product/([a-zA-Z0-9_-]+)/?$ single_product.php?slug=$1 [L,QSA]
+
+# Shop by Category: /category/main-gates
+RewriteRule ^category/([a-zA-Z0-9_-]+)/?$ shop.php?cat_slug=$1 [L,QSA]
+
+# Static pages
+RewriteRule ^shop/?$ shop.php [L,QSA]
+RewriteRule ^about/?$ about.php [L,QSA]
+RewriteRule ^contact/?$ contact.php [L,QSA]
+RewriteRule ^categories/?$ catagories.php [L,QSA]
+RewriteRule ^privacy-policy/?$ privacy.php [L,QSA]
+RewriteRule ^terms-conditions/?$ term_condition.php [L,QSA]
